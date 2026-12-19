@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خلاصه گزارش عملکرد هیئت‌مدیره | اتحادیه صنف خواربار و لبنیات شهرستان اراک</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --primary: #0d6e6e;
+      --primary-dark: #0a5252;
+      --primary-light: #e6f4f4;
+      --accent: #c9a227;
+      --accent-soft: #f8f1d9;
+      --text: #1e293b;
+      --text-light: #64748b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --shadow: 0 10px 40px -10px rgba(13, 110, 110, 0.12);
+      --radius: 18px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Vazirmatn', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    /* ========== HEADER ========== */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, #0a5252 0%, #0d6e6e 45%, #148a8a 100%);
+      color: white;
+      padding: 3.5rem 1.5rem 5rem;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: 
+        radial-gradient(circle at 20% 80%, rgba(201, 162, 39, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 40%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      animation: fadeUp 0.9s ease-out;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      padding: 0.4rem 1.2rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 1.5rem;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .hero h1 {
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 800;
+      line-height: 1.4;
+      margin-bottom: 0.8rem;
+      letter-spacing: -0.5px;
+    }
+
+    .hero .period {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      font-weight: 400;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-ornament {
+      width: 80px;
+      height: 4px;
+      background: var(--accent);
+      margin: 0 auto;
+      border-radius: 2px;
+    }
+
+    /* ========== MAIN ========== */
+    .container {
+      max-width: 960px;
+      margin: -3rem auto 4rem;
+      padding: 0 1.2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Intro Card */
+    .intro-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 2.2rem 2rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 2rem;
+      animation: fadeUp 0.8s ease-out 0.15s both;
+      border-top: 5px solid var(--primary);
+    }
+
+    .intro-card .bismillah {
+      text-align: center;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 1.2rem;
+    }
+
+    .intro-card p {
+      color: var(--text);
+      font-size: 1.02rem;
+      text-align: justify;
+      margin-bottom: 1rem;
+    }
+
+    .intro-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Section Cards */
+    .section {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 2rem 1.8rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 1.8rem;
+      animation: fadeUp 0.7s ease-out both;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .section:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 50px -12px rgba(13, 110, 110, 0.18);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.6rem;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid var(--primary-light);
+    }
+
+    .section-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      color: white;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, var(--primary), #148a8a);
+      box-shadow: 0 6px 16px rgba(13, 110, 110, 0.3);
+    }
+
+    .section-header h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .item-list {
+      list-style: none;
+    }
+
+    .item-list li {
+      position: relative;
+      padding: 0.85rem 0 0.85rem 0;
+      padding-right: 2.2rem;
+      border-bottom: 1px dashed #e2e8f0;
+      font-size: 0.98rem;
+      color: var(--text);
+      transition: background 0.25s ease;
+    }
+
+    .item-list li:last-child {
+      border-bottom: none;
+    }
+
+    .item-list li:hover {
+      background: var(--primary-light);
+      border-radius: 10px;
+      padding-right: 2.4rem;
+      margin: 0 -0.6rem;
+      padding-left: 0.6rem;
+    }
+
+    .item-list li::before {
+      content: '';
+      position: absolute;
+      right: 0.3rem;
+      top: 1.15rem;
+      width: 10px;
+      height: 10px;
+      background: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 0 0 4px var(--accent-soft);
+    }
+
+    .item-list .date {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.15rem 0.7rem;
+      border-radius: 20px;
+      margin-right: 0.4rem;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.2rem;
+    }
+
+    .stat-card {
+      background: linear-gradient(145deg, #f0f9f9, #ffffff);
+      border: 1px solid #d1eaea;
+      border-radius: 16px;
+      padding: 1.4rem 1rem;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--primary);
+      box-shadow: 0 12px 25px -8px rgba(13, 110, 110, 0.2);
+    }
+
+    .stat-card .icon {
+      font-size: 1.6rem;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-card .number {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      line-height: 1.2;
+    }
+
+    .stat-card .label {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      margin-top: 0.3rem;
+    }
+
+    /* Social Stats */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1rem;
+      margin-top: 1.2rem;
+    }
+
+    .social-card {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      padding: 1rem 1.1rem;
+      border-radius: 14px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      transition: all 0.3s ease;
+    }
+
+    .social-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px -6px rgba(0,0,0,0.1);
+    }
+
+    .social-card i {
+      font-size: 1.5rem;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      color: white;
+    }
+
+    .social-card.telegram i { background: #229ED9; }
+    .social-card.instagram i { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+    .social-card.eitaa i { background: #f36c00; }
+    .social-card.aparat i { background: #ed145b; }
+
+    .social-card .info .count {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text);
+    }
+
+    .social-card .info .name {
+      font-size: 0.8rem;
+      color: var(--text-light);
+    }
+
+    /* Closing */
+    .closing {
+      background: linear-gradient(135deg, var(--primary-light), #ffffff);
+      border: 1px solid #c5e4e4;
+      border-radius: var(--radius);
+      padding: 2rem;
+      text-align: center;
+      margin-bottom: 2rem;
+      animation: fadeUp 0.7s ease-out both;
+    }
+
+    .closing p {
+      font-size: 1.05rem;
+      color: var(--text);
+      max-width: 720px;
+      margin: 0 auto 1rem;
+      text-align: justify;
+    }
+
+    .closing .season {
+      display: inline-block;
+      margin-top: 0.8rem;
+      font-weight: 600;
+      color: var(--primary);
+      font-size: 1.05rem;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--primary-dark);
+      color: white;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .footer h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+
+    .footer .channels {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.8rem;
+      margin: 1.2rem 0;
+    }
+
+    .footer .channels span {
+      background: rgba(255,255,255,0.12);
+      padding: 0.35rem 1rem;
+      border-radius: 30px;
+      font-size: 0.9rem;
+    }
+
+    .footer .contact {
+      margin-top: 1.2rem;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    .footer .contact a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Animations */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .section:nth-child(1) { animation-delay: 0.1s; }
+    .section:nth-child(2) { animation-delay: 0.2s; }
+    .section:nth-child(3) { animation-delay: 0.25s; }
+    .section:nth-child(4) { animation-delay: 0.3s; }
+    .section:nth-child(5) { animation-delay: 0.35s; }
+    .section:nth-child(6) { animation-delay: 0.4s; }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .hero {
+        padding: 2.5rem 1rem 4rem;
+      }
+      .intro-card, .section {
+        padding: 1.5rem 1.2rem;
+      }
+      .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.7rem;
+      }
+      .stats-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-content">
+      <div class="badge">
+        <i class="fas fa-building-columns"></i>
+        اتحادیه صنف خواربار و لبنیات شهرستان اراک
+      </div>
+      <h1>خلاصه گزارش عملکرد هیئت‌مدیره</h1>
+      <p class="period">از ۱ آذر ۱۴۰۴ تا ۱ آذر ۱۴۰۵</p>
+      <div class="hero-ornament"></div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Intro -->
+    <div class="intro-card">
+      <div class="bismillah">به نام خداوند جان و خرد</div>
+      <p>
+        همکاران ارجمند و اعضای گرامی اتحادیه صنف خواربار و لبنیات شهرستان اراک
+      </p>
+      <p>
+        آنچه پیش روی است چکیده‌ای از کوشش‌ها، پیگیری‌ها و کارکرد هیئت‌مدیره اتحادیه در بازه‌ی زمانی یکم آذر ۱۴۰۴ تا یکم آذر ۱۴۰۵ است؛ دوره‌ای که در آن، با تکیه بر همدلی، همراهی و مسئولیت‌پذیری، کوشیده‌ایم در راستای پاسداشت حقوق صنفی، بهبود شرایط کاری، گسترش خدمات و امکانات رفاهی و پیگیری خواسته‌های همکاران ارجمندمان گام برداریم.
+      </p>
+      <p>
+        باور داریم که اتحادیه‌های صنفی نبایستی تنها یک نهاد اداری باشند، بلکه باید آنها را خانه‌ی مشترک همه‌ی همکاران و پشتیبان حقوق و خواسته‌های آنان دانست. از این روی، کوشیده‌ایم افزون بر انجام وظایف قانونی و سازمانی خود، در زمینه‌ی رفاه همکاران، مشکلات صنفی، مسائل مالیاتی و نقش‌های اجتماعی نیز گام‌هایی سازنده برداریم.
+      </p>
+      <p>
+        آنچه در این گزارشِ کوتاه آمده، برآمده از همراهی و هم‌اندیشی اعضای هیئت‌مدیره، همکاران اجرایی و همراهی ارزشمند همکاران ارجمند صنف است. امید است تا این کوشش‌ها در کنار انجام وظایف قانونی، گامی هرچند کوچک در راه بهبود جایگاه و شرایط کاری خانواده‌ی بزرگ خواربار و لبنیات شهرستان اراک باشد.
+      </p>
+    </div>
+
+    <!-- Section 1 -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon"><i class="fas fa-hand-holding-heart"></i></div>
+        <h2>۱. گسترش خدمات رفاهی همکاران</h2>
+      </div>
+      <ul class="item-list">
+        <li>
+          کرایه اتاق در «هتل سه ستاره سایه» در شهر مشهد برای بهره‌مندی همکاران پس از برنده‌شدن در قرعه‌کشی
+          <span class="date">مهر ۱۴۰۴</span>
+        </li>
+        <li>
+          کرایه اتاق در «مجتمع دایی حسین» در شهر فریدونکنار برای بهره‌مندی همکاران پس از برنده‌شدن در قرعه‌کشی
+          <span class="date">امرداد ۱۴۰۵</span>
+        </li>
+        <li>
+          پیگیری بهره‌مندی همکاران از طرح اعتبار دوبرابری «شهربازی لاله اراک»
+          <span class="date">شهریور ۱۴۰۵</span>
+        </li>
+        <li>
+          اطلاع‌رسانی و پیگیری برقراری خدمات بیمه‌ای تکمیلی همکاران
+          <span class="date">شهریور ۱۴۰۵</span>
+        </li>
+        <li>
+          توافق با «کافه فست‌فود سه‌سوت» برای ارائه خدمات با ۱۵٪ تخفیف برای همکاران
+          <span class="date">شهریور ۱۴۰۵</span>
+        </li>
+        <li>
+          تهیه‌ی بلیت با تخفیف ۵۰٪ برای بهره‌مندی همکاران از «استخر آفتاب ایثار اراک»
+          <span class="date">شهریور ۱۴۰۵</span>
+        </li>
+        <li>
+          توافق با «کافه‌رستوران دنیز» برای ارائه خدمات با تخفیف‌های ویژه برای همکاران صنف
+          <span class="date">مهر ۱۴۰۵</span>
+        </li>
+        <li>
+          کرایه اتاق در هتل‌های «رسالت» و «مایسا» مشهد برای بهره‌مندی همکاران پس از برنده‌شدن در قرعه‌کشی
+          <span class="date">مهر ۱۴۰۵</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+        <h2>۲. پیگیری مطالبات کالابرگ الکترونیکی و سایر حقوق همکاران</h2>
+      </div>
+      <ul class="item-list">
+        <li>پیگیری مطالبات همکاران مجری طرح کالابرگ الکترونیکی از راه‌های گوناگون؛ طرح موضوع در نشست‌ها، رایزنی با مقامات استانی و شهرستانی و وزارتخانه مربوط</li>
+        <li>گردآوری و سامان‌دهی اطلاعات فروشگاه‌ها، مبالغ مطالبات و مشخصات حساب‌های بانکی با اعلام فراخوان، برای انجام پیگیری‌های مستند و ارسال به دستگاه‌های مربوط</li>
+        <li>پیگیری چندباره در بازه‌های زمانی گوناگون پیرامون دیرکرد در واریز مطالبات و بازتاب پیامدهای مالی آن برای همکاران</li>
+        <li>طرح و پیگیری مشکلات اقتصادی و موانع کسب‌وکار اعضا از طریق دستگاه‌های ذی‌ربط</li>
+      </ul>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon"><i class="fas fa-calculator"></i></div>
+        <h2>۳. راهنمایی‌ها و آگاهی‌رسانی‌های مالیاتی</h2>
+      </div>
+      <ul class="item-list">
+        <li>
+          آگاهی‌رسانی میز خدمت مالیاتی مستقر در ساختمان اتاق اصناف مرکز استان مرکزی برای راهنمایی همکاران در تنظیم اظهارنامه عملکرد سال ۱۴۰۴
+          <span class="date">آبان ۱۴۰۵</span>
+        </li>
+        <li>آگاهی‌رسانی مسائل مربوط به موضوع برگ‌های تشخیص مالیاتی سال ۱۳۹۹</li>
+        <li>مشارکت در نشست‌های مرتبط با مسائل مالیاتی همکاران</li>
+        <li>آگاهی‌رسانی پیرامون همسان‌سازی اینتاکد و زمینه‌ی فعالیت واقعی همکاران</li>
+        <li>آگاهی‌رسانی پیرامون تغییرات ضوابط صدور گواهی مالیاتی موضوع ماده (۱۸۶) قانون مالیات‌های مستقیم</li>
+      </ul>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon"><i class="fas fa-sitemap"></i></div>
+        <h2>۴. امور تشکیلاتی و سامان‌دهی وظایف اتحادیه</h2>
+      </div>
+      <ul class="item-list">
+        <li>برگزاری نشست‌های دوره‌ای هیئت‌مدیره با هدف بررسی مسائل و مشکلات صنفی همکاران</li>
+        <li>دیدار و تعامل با هیئت‌رئیسه‌ی جدید اتاق اصناف مرکز استان مرکزی</li>
+        <li>پیگیری سامان‌دهی امور بازرسی و بازدیدهای دوره‌ای از واحدهای صنفی</li>
+        <li>آگاهی‌رسانی پیرامون انجام پرداخت برخط و تلفنی حق عضویت همکاران در راستای کاهش هزینه‌های زمانی و مالی</li>
+        <li>آگاهی‌رسانی و پیگیری موضوع کرایه‌دادن ساختمان پیشین اتحادیه</li>
+        <li>انتشار پیام‌های بهداشتی و استانداردی پیرامون کالاهای غیرمجاز، غیربهداشتی و مشمول جمع‌آوری در کوتاه‌ترین زمان ممکن</li>
+        <li>آگاهی‌رسانی ضوابط مربوط به فروش کالاها و لزوم برچسب‌گذاری نرخ کالاها</li>
+        <li>پیگیری مسائل مرتبط با حقوق صنفی و رفع موانع کسب‌وکار</li>
+      </ul>
+    </section>
+
+    <!-- Stats -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon"><i class="fas fa-chart-pie"></i></div>
+        <h2>نگاهی به آمار و گستره‌ی فعالیت اتحادیه</h2>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="icon"><i class="fas fa-users"></i></div>
+          <div class="number">۳٬۰۹۵</div>
+          <div class="label">اعضای فعال</div>
+        </div>
+        <div class="stat-card">
+          <div class="icon"><i class="fas fa-male"></i></div>
+          <div class="number">۲٬۲۰۳</div>
+          <div class="label">اعضای مرد</div>
+        </div>
+        <div class="stat-card">
+          <div class="icon"><i class="fas fa-female"></i></div>
+          <div class="number">۸۹۲</div>
+          <div class="label">اعضای زن</div>
+        </div>
+        <div class="stat-card">
+          <div class="icon"><i class="fas fa-id-card"></i></div>
+          <div class="number">۴۷۳</div>
+          <div class="label">پروانه کسب صادرشده</div>
+        </div>
+      </div>
+
+      <h3 style="margin: 2rem 0 1rem; font-size: 1.1rem; color: var(--primary-dark);">
+        <i class="fas fa-share-nodes" style="margin-left: 0.5rem;"></i>
+        دنبال‌کنندگان در شبکه‌های اجتماعی
+      </h3>
+
+      <div class="social-grid">
+        <div class="social-card telegram">
+          <i class="fab fa-telegram"></i>
+          <div class="info">
+            <div class="count">۱٬۴۶۹</div>
+            <div class="name">تلگرام</div>
+          </div>
+        </div>
+        <div class="social-card instagram">
+          <i class="fab fa-instagram"></i>
+          <div class="info">
+            <div class="count">۱٬۰۱۲</div>
+            <div class="name">اینستاگرام</div>
+          </div>
+        </div>
+        <div class="social-card eitaa">
+          <i class="fas fa-comment-dots"></i>
+          <div class="info">
+            <div class="count">۱٬۰۰۱</div>
+            <div class="name">ایتا</div>
+          </div>
+        </div>
+        <div class="social-card aparat">
+          <i class="fas fa-play-circle"></i>
+          <div class="info">
+            <div class="count">۶</div>
+            <div class="name">آپارات</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5 -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon"><i class="fas fa-scale-balanced"></i></div>
+        <h2>۵. پاسداشت حقوق صنفی و مسئولیت اجتماعی</h2>
+      </div>
+      <ul class="item-list">
+        <li>تلاش در زنده‌نگاه‌داری و پاسداشت زبان شیرین فارسی با به‌کارگیری واژگان فارسی در آگهی‌ها و فرسته‌های اتحادیه</li>
+        <li>آگاهی‌رسانی و دعوت از همکاران برای مشارکت در تأمین نیازهای افراد تحت پوشش مؤسساتی همچون «مؤسسه خیریه امام رضا (ع) اراک» و...</li>
+      </ul>
+    </section>
+
+    <!-- Closing -->
+    <div class="closing">
+      <p>
+        در پایان، بر خود لازم می‌دانیم تا همچون پیامی که به‌تازگی منتشر شد، از همه‌ی همکاران ارجمند که با همراهی، شکیبایی، پیشنهادها، دلگرمی‌ها و انتقادهای سازنده‌ی خویش، پشتیبان هیئت‌مدیره بوده‌اند، سپاسگزاری کنیم.
+      </p>
+      <p>
+        در روزها و ماه‌های پیش روی نیز برآنیم تا با بهره‌گیری از دیدگاه‌ها و پیشنهادهای همکاران گرامی، اقدامات دیگری را برنامه‌ریزی کرده و انجام دهیم.
+      </p>
+      <div class="season">پاییز ۱۴۰۵</div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <h3>روابط عمومی اتحادیه صنف خواربار و لبنیات شهرستان اراک</h3>
+      <div class="channels">
+        <span>تارنما</span>
+        <span>اینستاگرام</span>
+        <span>تلگرام</span>
+        <span>ایتا</span>
+        <span>آپارات</span>
+        <span>پیوندها</span>
+      </div>
+      <div class="contact">
+        <div style="margin-bottom: 0.4rem;">@KharbarArak</div>
+        <div>تلفن: ۰۸۶-۳۳۴۲۰۱۴۱ تا ۷</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
